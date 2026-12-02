@@ -1,0 +1,32 @@
+# Folder & file hasil build PyInstaller (.exe sangat besar)
+build/
+dist/
+*.exe
+*.spec
+
+# Cache & Virtual Environment Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Data lokal & pengaturan pribadi (path file lagu spesifik di PC)
+playlist.json
+eq_config.json
+
+# File media agar tidak melanggar hak cipta / memenuhi repo
+*.mp3
+*.mp4
+*.mkv
+*.wav
+*.flac
+*.m4a
+*.avi
+
+# File konfigurasi editor / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
