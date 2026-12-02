@@ -28,7 +28,7 @@ Aplikasi pemutar musik dan video desktop berbasis Python (`PySide6` + `libVLC`) 
 
 1. **Download atau Clone Repository:**
    ```powershell
-   git clone [https://github.com/username-anda/nama-repo.git](https://github.com/username-anda/nama-repo.git)
+   git clone [https://github.com/rikiar3/Musik-mp3-mp4.git](https://github.com/rikiar3/Musik-mp3-mp4.git)
    cd nama-repo
    ```
    *(Atau klik tombol **Code → Download ZIP** di halaman repository ini lalu ekstrak foldernya).*
